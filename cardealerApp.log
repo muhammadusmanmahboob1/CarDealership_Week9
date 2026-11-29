@@ -1,0 +1,512 @@
+Nov 29, 2026 2:16:40 AM Dealership configureLogging
+INFO: Logging initialized. Log file: cardealerApp.log
+Nov 29, 2026 2:16:40 AM Dealership main
+INFO: Dealership application started
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: loadVehicles called with file: vehicle.txt
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Ford Focus
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM ElectricVehicle <init>
+INFO: ElectricVehicle constructor called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM ElectricVehicle <init>
+INFO: ElectricVehicle constructor called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Renault Zoe
+Nov 29, 2026 2:16:40 AM ElectricVehicle <init>
+INFO: ElectricVehicle constructor called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for Kia EV6
+Nov 29, 2026 2:16:40 AM ElectricVehicle <init>
+INFO: ElectricVehicle constructor called for Kia EV6
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: Kia EV6
+Nov 29, 2026 2:16:40 AM Vehicle <init>
+INFO: Vehicle constructor called for VW ID.3
+Nov 29, 2026 2:16:40 AM ElectricVehicle <init>
+INFO: ElectricVehicle constructor called for VW ID.3
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:40 AM Vehicle compareTo
+INFO: compareTo called
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Loaded vehicle: VW ID.3
+Nov 29, 2026 2:16:40 AM Dealership loadVehicles
+INFO: Finished loading vehicles. Count: 10
+Nov 29, 2026 2:16:40 AM Dealership createReport
+INFO: createReport called
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Opel Astra
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Ford Focus
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Volkswagen Golf
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Renault Zoe
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for Toyota Corolla
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for VW ID.3
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM Vehicle getAge
+INFO: getAge called for VW ID.3
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:40 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:40 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:40 AM Vehicle getKm
+INFO: getKm called for BMW 320d
+Nov 29, 2026 2:16:41 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for BMW 320d
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for BMW 320d
+Nov 29, 2026 2:16:41 AM Vehicle getAge
+INFO: getAge called for BMW 320d
+Nov 29, 2026 2:16:41 AM Vehicle getKm
+INFO: getKm called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM Vehicle getAge
+INFO: getAge called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:41 AM Vehicle getKm
+INFO: getKm called for Kia EV6
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:41 AM Vehicle getAge
+INFO: getAge called for Kia EV6
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM Vehicle toString
+INFO: toString called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle averageKmPerYear
+INFO: averageKmPerYear called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle getBrand
+INFO: getBrand called
+Nov 29, 2026 2:16:41 AM ElectricVehicle getBatteryCapacity
+INFO: getBatteryCapacity called
+Nov 29, 2026 2:16:41 AM Vehicle averageKmPerYear
+INFO: averageKmPerYear called for Kia EV6
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Ford Focus
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Volkswagen Golf
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Renault Zoe
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:41 AM ElectricVehicle toString
+INFO: ElectricVehicle toString called
+Nov 29, 2026 2:16:41 AM Vehicle toString
+INFO: toString called for Renault Zoe
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Renault Zoe
+Nov 29, 2026 2:16:41 AM Vehicle averageKmPerYear
+INFO: averageKmPerYear called for Renault Zoe
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Nissan Leaf
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:41 AM ElectricVehicle toString
+INFO: ElectricVehicle toString called
+Nov 29, 2026 2:16:41 AM Vehicle toString
+INFO: toString called for Nissan Leaf
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Nissan Leaf
+Nov 29, 2026 2:16:41 AM Vehicle averageKmPerYear
+INFO: averageKmPerYear called for Nissan Leaf
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle toString
+INFO: toString called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle averageKmPerYear
+INFO: averageKmPerYear called for Toyota Corolla
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for VW ID.3
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for VW ID.3
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for BMW 320d
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Tesla Model 3
+Nov 29, 2026 2:16:41 AM Vehicle getFuelType
+INFO: getFuelType called for Kia EV6
+Nov 29, 2026 2:16:41 AM ElectricVehicle getFinalPrice
+INFO: ElectricVehicle getFinalPrice called
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Kia EV6
+Nov 29, 2026 2:16:41 AM Vehicle applyDiscount
+INFO: applyDiscount called for Opel Astra, percentage=10
+Nov 29, 2026 2:16:41 AM Vehicle getBrand
+INFO: getBrand called
+Nov 29, 2026 2:16:41 AM Vehicle getFinalPrice
+INFO: getFinalPrice called for Opel Astra
+Nov 29, 2026 2:16:41 AM Vehicle calculatePriceBeforeElectricExtras
+INFO: calculatePriceBeforeElectricExtras called for Opel Astra
+Nov 29, 2026 2:16:41 AM Dealership createReport
+INFO: Dealership report created successfully
+Nov 29, 2026 2:16:41 AM Dealership main
+INFO: Report saved to outputDealership.txt
+Nov 29, 2026 2:16:41 AM Dealership main
+INFO: Dealership application finished

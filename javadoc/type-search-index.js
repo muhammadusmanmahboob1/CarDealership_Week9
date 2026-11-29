@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"<Unnamed>","l":"Dealership"},{"p":"<Unnamed>","l":"ElectricInterface","k":"10"},{"p":"<Unnamed>","l":"ElectricVehicle"},{"p":"<Unnamed>","l":"Vehicle.FuelType","k":"9"},{"p":"<Unnamed>","l":"Vehicle"},{"p":"<Unnamed>","l":"VehicleInterface","k":"10"}];updateSearchResults();
